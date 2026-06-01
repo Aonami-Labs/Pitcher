@@ -1,0 +1,268 @@
+%PDF-1.4
+%ÿÿÿÿ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R] /Count 10 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 720 540] /Resources << /Font << /F1 23 0 R /F2 24 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 390 >>
+stream
+0.055 0.196 0.910 rg 0 0 8 540 re f
+BT /F2 12 Tf 0.055 0.196 0.910 rg 64 476 Td (SEED ROUND - 2026) Tj ET
+BT /F2 60 Tf 0.067 0.071 0.090 rg 64 436 Td (Relay) Tj ET
+BT /F1 15 Tf 0.13 0.13 0.15 rg 20 TL 64 366 Td
+(Instant payouts for gig platforms.) Tj
+T*
+T* (Pay your workers the second the job is done.) Tj
+T*
+ET
+BT /F1 9 Tf 0.42 0.45 0.50 rg 64 36 Td (Relay - Confidential - Slide 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 720 540] /Resources << /Font << /F1 23 0 R /F2 24 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 645 >>
+stream
+0.055 0.196 0.910 rg 0 0 8 540 re f
+BT /F2 12 Tf 0.055 0.196 0.910 rg 64 476 Td (PROBLEM) Tj ET
+BT /F2 34 Tf 0.067 0.071 0.090 rg 64 436 Td (Gig workers wait days to get paid) Tj ET
+BT /F1 15 Tf 0.13 0.13 0.15 rg 20 TL 64 392 Td
+(On most platforms, workers wait 3-7 days for payouts to clear.) Tj
+T*
+T* (Delayed pay is the #1 cited reason gig workers churn off a platform.) Tj
+T*
+T* (Platforms lose 18% of active workers each month to faster-paying rivals.) Tj
+T*
+T* (Existing rails \(ACH, bank transfer\) were built for payroll, not on-demand) Tj
+T* (work.) Tj
+T*
+ET
+BT /F1 9 Tf 0.42 0.45 0.50 rg 64 36 Td (Relay - Confidential - Slide 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 720 540] /Resources << /Font << /F1 23 0 R /F2 24 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 628 >>
+stream
+0.055 0.196 0.910 rg 0 0 8 540 re f
+BT /F2 12 Tf 0.055 0.196 0.910 rg 64 476 Td (SOLUTION) Tj ET
+BT /F2 34 Tf 0.067 0.071 0.090 rg 64 436 Td (Payouts in under two seconds) Tj ET
+BT /F1 15 Tf 0.13 0.13 0.15 rg 20 TL 64 392 Td
+(Relay is a single API that pushes money to a worker the instant a job is done.) Tj
+T*
+T* (One integration replaces ACH, card rails, and wallet top-ups.) Tj
+T*
+T* (Workers get paid to a card, bank, or wallet in under 2 seconds, 24/7.) Tj
+T*
+T* (Platforms turn payout speed into a retention and recruiting advantage.) Tj
+T*
+ET
+BT /F1 9 Tf 0.42 0.45 0.50 rg 64 36 Td (Relay - Confidential - Slide 3) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 720 540] /Resources << /Font << /F1 23 0 R /F2 24 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 653 >>
+stream
+0.055 0.196 0.910 rg 0 0 8 540 re f
+BT /F2 12 Tf 0.055 0.196 0.910 rg 64 476 Td (PRODUCT) Tj ET
+BT /F2 34 Tf 0.067 0.071 0.090 rg 64 436 Td (How Relay works) Tj ET
+BT /F1 15 Tf 0.13 0.13 0.15 rg 20 TL 64 392 Td
+(1. Platform calls POST /payouts when a job completes.) Tj
+T*
+T* (2. Relay routes to the fastest rail for that worker and destination.) Tj
+T*
+T* (3. Funds land in seconds; the worker gets a push notification.) Tj
+T*
+T* (Dashboard shows every payout, fee, and failure in real time.) Tj
+T*
+T* (SDKs for Node, Python, and Ruby. Live in a day, not a quarter.) Tj
+T*
+ET
+BT /F1 9 Tf 0.42 0.45 0.50 rg 64 36 Td (Relay - Confidential - Slide 4) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 720 540] /Resources << /Font << /F1 23 0 R /F2 24 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 624 >>
+stream
+0.055 0.196 0.910 rg 0 0 8 540 re f
+BT /F2 12 Tf 0.055 0.196 0.910 rg 64 476 Td (MARKET) Tj ET
+BT /F2 34 Tf 0.067 0.071 0.090 rg 64 436 Td (A large, fast-growing wedge) Tj ET
+BT /F1 15 Tf 0.13 0.13 0.15 rg 20 TL 64 392 Td
+(TAM: $42B in annual gig-economy payout volume across North America and Europe.) Tj
+T*
+T* (SAM: $11B in instant-payout-eligible volume on platforms with 1k+ workers.) Tj
+T*
+T* (SOM: $640M of payout volume we can serve in the first three target verticals.) Tj
+T*
+T* (The gig workforce is growing 17% year over year.) Tj
+T*
+ET
+BT /F1 9 Tf 0.42 0.45 0.50 rg 64 36 Td (Relay - Confidential - Slide 5) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 720 540] /Resources << /Font << /F1 23 0 R /F2 24 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 583 >>
+stream
+0.055 0.196 0.910 rg 0 0 8 540 re f
+BT /F2 12 Tf 0.055 0.196 0.910 rg 64 476 Td (BUSINESS MODEL) Tj ET
+BT /F2 34 Tf 0.067 0.071 0.090 rg 64 436 Td (We earn on every payout) Tj ET
+BT /F1 15 Tf 0.13 0.13 0.15 rg 20 TL 64 392 Td
+(Transaction fee: 0.9% per instant payout, paid by the platform.) Tj
+T*
+T* (Platform subscription: $499 to $2,500 per month for dashboard and SLAs.) Tj
+T*
+T* (Blended take rate of 1.1% on processed volume.) Tj
+T*
+T* (Gross margin of 62% after rail and processing costs.) Tj
+T*
+ET
+BT /F1 9 Tf 0.42 0.45 0.50 rg 64 36 Td (Relay - Confidential - Slide 6) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 720 540] /Resources << /Font << /F1 23 0 R /F2 24 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 601 >>
+stream
+0.055 0.196 0.910 rg 0 0 8 540 re f
+BT /F2 12 Tf 0.055 0.196 0.910 rg 64 476 Td (TRACTION) Tj ET
+BT /F2 34 Tf 0.067 0.071 0.090 rg 64 436 Td (Live and growing) Tj ET
+BT /F1 15 Tf 0.13 0.13 0.15 rg 20 TL 64 392 Td
+($84k MRR, up from $19k six months ago - 28% month over month.) Tj
+T*
+T* (14 platforms live, including two with 50k+ active workers.) Tj
+T*
+T* ($96M in payout volume processed in the last 90 days.) Tj
+T*
+T* (Net revenue retention of 134%.) Tj
+T*
+T* (Logos: ShiftGrid, HaulNow, CareCircle, Dispatchly.) Tj
+T*
+ET
+BT /F1 9 Tf 0.42 0.45 0.50 rg 64 36 Td (Relay - Confidential - Slide 7) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 720 540] /Resources << /Font << /F1 23 0 R /F2 24 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 622 >>
+stream
+0.055 0.196 0.910 rg 0 0 8 540 re f
+BT /F2 12 Tf 0.055 0.196 0.910 rg 64 476 Td (GO-TO-MARKET) Tj ET
+BT /F2 34 Tf 0.067 0.071 0.090 rg 64 436 Td (Developer-led, partnership-fed) Tj ET
+BT /F1 15 Tf 0.13 0.13 0.15 rg 20 TL 64 392 Td
+(Self-serve API with a free sandbox; developers integrate before sales is) Tj
+T* (involved.) Tj
+T*
+T* (Co-marketing with payroll and workforce-management platforms.) Tj
+T*
+T* (Revenue-share referral deals with two gig-platform infrastructure vendors.) Tj
+T*
+T* (CAC of $1,900; payback in under 4 months.) Tj
+T*
+ET
+BT /F1 9 Tf 0.42 0.45 0.50 rg 64 36 Td (Relay - Confidential - Slide 8) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 720 540] /Resources << /Font << /F1 23 0 R /F2 24 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 620 >>
+stream
+0.055 0.196 0.910 rg 0 0 8 540 re f
+BT /F2 12 Tf 0.055 0.196 0.910 rg 64 476 Td (TEAM) Tj ET
+BT /F2 34 Tf 0.067 0.071 0.090 rg 64 436 Td (Built by payments operators) Tj ET
+BT /F1 15 Tf 0.13 0.13 0.15 rg 20 TL 64 392 Td
+(Maya Okonkwo, CEO - early payments PM at Stripe; shipped payouts to 40) Tj
+T* (countries.) Tj
+T*
+T* (Daniel Reyes, CTO - staff engineer at Marqeta; built card-issuing) Tj
+T* (infrastructure.) Tj
+T*
+T* (Priya Nair, Head of Risk - 9 years in fraud and compliance at Adyen.) Tj
+T*
+T* (11 people total; 6 engineers.) Tj
+T*
+ET
+BT /F1 9 Tf 0.42 0.45 0.50 rg 64 36 Td (Relay - Confidential - Slide 9) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 720 540] /Resources << /Font << /F1 23 0 R /F2 24 0 R >> >> /Contents 22 0 R >>
+endobj
+22 0 obj
+<< /Length 512 >>
+stream
+0.055 0.196 0.910 rg 0 0 8 540 re f
+BT /F2 12 Tf 0.055 0.196 0.910 rg 64 476 Td (THE ASK) Tj ET
+BT /F2 34 Tf 0.067 0.071 0.090 rg 64 436 Td (Raising $6M seed) Tj ET
+BT /F1 15 Tf 0.13 0.13 0.15 rg 20 TL 64 392 Td
+(Raising $6M to reach $1M MRR and expand into two new verticals.) Tj
+T*
+T* (Use of funds: 55% engineering, 25% go-to-market, 20% risk and compliance.) Tj
+T*
+T* (Projected to reach default-alive within 24 months.) Tj
+T*
+ET
+BT /F1 9 Tf 0.42 0.45 0.50 rg 64 36 Td (Relay - Confidential - Slide 10) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+24 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 25
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000182 00000 n 
+0000000320 00000 n 
+0000000761 00000 n 
+0000000899 00000 n 
+0000001595 00000 n 
+0000001733 00000 n 
+0000002412 00000 n 
+0000002551 00000 n 
+0000003256 00000 n 
+0000003396 00000 n 
+0000004072 00000 n 
+0000004212 00000 n 
+0000004847 00000 n 
+0000004987 00000 n 
+0000005640 00000 n 
+0000005780 00000 n 
+0000006454 00000 n 
+0000006594 00000 n 
+0000007266 00000 n 
+0000007406 00000 n 
+0000007970 00000 n 
+0000008041 00000 n 
+trailer
+<< /Size 25 /Root 1 0 R >>
+startxref
+8117
+%%EOF
